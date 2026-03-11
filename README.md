@@ -15,14 +15,3 @@ This project simulates planets orbiting a central star using a simplified gravit
 ## Physics Used
 The simulation uses a simplified form of Newtonian gravity: gravity = GM / r²
 
-Each frame:
-- gravity changes velocity
-- velocity changes position
-
-This produces curved orbital paths around the central star.
-
-## Features
-- Central star
-- Multiple orbiting planets
-- Different orbit sizes and speeds
-- Trail on/off toggle with mouse click
