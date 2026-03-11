@@ -28,10 +28,15 @@ while running:
     screen.fill((0,0,0))
 
     pygame.draw.circle(screen, (255, 255, 255), (star_x, star_y), 10)
-    pygame.draw.circle(screen, (100, 150, 255), (int(planet_x), int(planet_y)), 6)
 
+    dx = star_x - planet_x
+    dy = star_y - planet_y
+
+    distance = (dx**2 + dy**2) ** 0.5   
     planet_x += vx
     planet_y += vy
+
+    pygame.draw.circle(screen, (100, 150, 255), (int(planet_x), int(planet_y)), 6)
 
     pygame.display.flip()
     clock.tick(60)
